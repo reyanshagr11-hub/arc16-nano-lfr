@@ -56,3 +56,8 @@ Change one thing at a time. The defaults are only a starting point.
 
 No low-battery cutoff, run time limit, saved settings or special handling of crossings and gaps. Use a battery alarm
 with LiPo or Li-ion packs, and note that the robot keeps searching until a button is pressed if it loses the line.
+
+## Contributors
+Reyansh Agarwal
+Vivaan Chugh
+Claudelius Maximus III (also known as 'Claude')
