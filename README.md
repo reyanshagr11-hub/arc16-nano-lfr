@@ -58,6 +58,6 @@ No low-battery cutoff, run time limit, saved settings or special handling of cro
 with LiPo or Li-ion packs, and note that the robot keeps searching until a button is pressed if it loses the line.
 
 ## Contributors
-Reyansh Agarwal
-Vivaan Chugh
+Reyansh Agrawal 
+Vivaan Chugh 
 Claudelius Maximus III (also known as 'Claude')
